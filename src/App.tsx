@@ -3,7 +3,6 @@ import { BookOpen, FileText, Plus, Download, Sparkles, Search, Moon, Sun, Trash2
 import { supabase, hasSupabase } from './lib/supabase'
 import { generateCaseStudy } from './lib/generate'
 import type { CaseStudy, Section } from './types'
-import html2canvas from 'html2canvas'
 import jsPDF from 'jspdf'
 
 const initialTopic = ''
