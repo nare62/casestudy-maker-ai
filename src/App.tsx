@@ -4,6 +4,7 @@ import { supabase, hasSupabase } from './lib/supabase'
 import { generateCaseStudy } from './lib/generate'
 import type { CaseStudy, Section } from './types'
 import jsPDF from 'jspdf'
+import html2canvas from 'html2canvas'
 
 const initialTopic = ''
 const uid = () => crypto.randomUUID()
